@@ -2,4 +2,8 @@
 name = "langchain-hello-world"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["langchain", "langchain-openai", "python-dotenv"]
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "python-dotenv",
+]
